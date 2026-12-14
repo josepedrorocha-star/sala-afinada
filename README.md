@@ -69,6 +69,6 @@ No install: a single `index.html` file. Also works offline (download `index.html
 
 ---
 
-Créditos / Credits: amostras de guitarra / guitar samples — tonejs-instruments (N. Brosowsky), CC-BY 3.0 · three.js (MIT).
+Créditos / Credits: amostras de guitarra / guitar samples — tonejs-instruments (N. Brosowsky), CC-BY 3.0 · three.js (MIT) · letras / fonts Inter Tight e IBM Plex Mono (SIL OFL 1.1).
 
 **Pedro Rocha · Blueprint & Riff**
